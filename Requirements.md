@@ -40,4 +40,4 @@ The backend will allow for both HTTP requests that manipulate the
 
 # Accreditation
 
-This project is based on an assignment provided by Justin Wolford at Oregon State University. Further information about the assignment can be found in the Resources folder of this Git project.
+This project is based on an assignment provided by Justin Wolford at Oregon State University. The assignment specification can be found [here](https://github.com/PadraigGillen/trading-ports/blob/master/Resources/REST_Planning_and_Implementation.pdf).
