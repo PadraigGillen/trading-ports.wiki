@@ -1,5 +1,5 @@
 # Project Pages:
 
-**Objective**
-**Requirements**
-**Technology Goals**
+* Objective
+* Requirements
+* Technology Goals
