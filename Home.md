@@ -1,5 +1,5 @@
 # Project Pages:
 
-* Objective
+* [Objective](https://github.com/PadraigGillen/ships_and_slips/wiki/Objective)
 * Requirements
 * Technology Goals
