@@ -1,6 +1,6 @@
 # Overview
 
-We are to develop a REST API that will create and modify boats and subsequently slips for boats to dock at, to mimic a collection of trading ports. Each user will have their own set of slips for boats to dock at and the 
+We are to develop a REST API that will create and modify boats and subsequently slips for boats to dock at. This is to mimic a collection of trading ports. Each user will have their own trading port, which will have their own number of slips for boats to dock in. In order for a person to have access to their own trading port, they will be required to log in through an Oauth service.
 
 ## Boats
 The Boat objects will have the following properties:
@@ -13,8 +13,10 @@ length - The length of the boat
 at_sea - A boolean indicating if the boat is at sea or not
 ```
 
-Each boat will be managed purely from the server. Its creation 
-
+Each boat will be managed purely by the needs of the back end server. The number of boats that well exist within the database will be equal to the equation 
+'''
+num_boats = int(sum(user_1_slips[] + user_2_slips[] + ... user_n_slips[]) * 0.8) 
+'''
 ## Slips
 The Slip objects will have the following format:
 
