@@ -11,6 +11,8 @@ The Boat objects will have the following format:
 "length":28, #The length of the boat
 "at_sea":false #A boolean indicating if the boat is at sea or not
 }
+***
+
 
 ## Slips
 The Slip objects will have the following format:
