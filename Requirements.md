@@ -46,14 +46,11 @@ A slip can only be created or destroyed by a user. If there are no
 
 ## Back-End
 
-All ship and slip data will be stored in a database that can be accessed and manipulated via REST API requests. To access the database, it will be required for an individual to log into their own personal session. In this session, they will have access to their own set of slips 
+All ship and slip data will be stored in a database that can be accessed and manipulated via REST API requests. To access the database, it will be required for an individual to log into their own personal session. In this session, they will have access to increasing or decreasing the number of slips that they own. The number of slips they own cannot be below 1. 
 
-The backend will allow for both HTTP requests that manipulate the 
+When a user requests to create an account the account begins with a single slip.  
 
 ## Front-End
-
-
-## Testing
 
 
 # Accreditation
