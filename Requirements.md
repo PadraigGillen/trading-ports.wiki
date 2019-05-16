@@ -55,4 +55,4 @@ When a user requests to create an account the account begins with a single slip.
 
 # Accreditation
 
-This project is based on an assignment provided by Justin Wolford at Oregon State University. The assignment specification can be found [here](https://github.com/PadraigGillen/trading-ports/blob/master/Resources/REST_Planning_and_Implementation.pdf).
+This project is based on an assignment provided by Justin Wolford at Oregon State University. The assignment specification can be found [here](https://github.com/PadraigGillen/trading-ports/blob/master/resources/REST_Planning_and_Implementation.pdf).
