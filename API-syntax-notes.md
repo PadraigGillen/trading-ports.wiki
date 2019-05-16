@@ -1,5 +1,10 @@
-# Boat
-- **POST**
+# ```/boat/```
+
+| URL |  | Notes |
+| :------------ |------------|-------|
+| / |  |  |
+| / |  |  |
+
 - **GET**
 - **DELETE**
 
@@ -8,12 +13,7 @@
 - **GET**
 - **DELETE**
 
-# Harbor/User?
-- **POST**
-- **GET**
-- **DELETE**
-
-# Port
+# Port / user
 - **POST**
 - **GET**
 - **DELETE?**
